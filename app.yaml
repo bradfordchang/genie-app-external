@@ -1,0 +1,8 @@
+command: ['npm', 'run', 'start']
+env:
+  - name: DATABRICKS_GENIE_SPACE_ID
+    valueFrom: genie-space
+  - name: DATABRICKS_CLIENT_ID
+    value_from: genie-app-sp/client-id
+  - name: DATABRICKS_CLIENT_SECRET
+    value_from: genie-app-sp/client-secret
